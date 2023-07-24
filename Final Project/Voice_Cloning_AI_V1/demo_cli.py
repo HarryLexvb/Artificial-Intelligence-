@@ -25,6 +25,8 @@ from vocoder1 import inference as vocoder
 from synthesizer1 import audio, cleaners
 from synthesizer1.models.tacotron import Tacotron
 
+import utils.transport
+import utils.session
 #default_models
 default_models = {
     "encoder": ("https://drive.google.com/uc?export=download&id=1q8mEGwCkFy23KZsinbuvdKAQLqNKbYf1", 17090379),
